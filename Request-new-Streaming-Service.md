@@ -5,3 +5,5 @@ For each feature you want added create a page snapshot with the addon Single Fil
 Features that require a snapshot with single file:
 * Skip intro button
 * Skip Credits card/button
+
+any other feature you want added
