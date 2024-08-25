@@ -1,5 +1,6 @@
 # Fix translation
 If the error is in the Browser extension:  [firefox/_locales/](https://github.com/Dreamlinerm/Netflix-Prime-Auto-Skip/blob/main/firefox/_locales)
+
 If the error is on the Web store page:  [docs/storeDescriptions/](https://github.com/Dreamlinerm/Netflix-Prime-Auto-Skip/tree/main/docs/storeDescriptions)
 
 
