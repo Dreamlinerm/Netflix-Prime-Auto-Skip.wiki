@@ -1,6 +1,6 @@
 # Fix translation
 If the error is in the Browser extension:  [firefox/_locales/](https://github.com/Dreamlinerm/Netflix-Prime-Auto-Skip/blob/main/firefox/_locales)
-
+<br>
 If the error is on the Web store page:  [docs/storeDescriptions/](https://github.com/Dreamlinerm/Netflix-Prime-Auto-Skip/tree/main/docs/storeDescriptions)
 
 
@@ -8,7 +8,7 @@ If the error is on the Web store page:  [docs/storeDescriptions/](https://github
 ## Add translation
 
 Add addon Localisation:
-Here you can see [all supported locales](https://developer.chrome.com/docs/webstore/i18n/#choosing-locales-to-support):
+Here you can see [all supported locales](https://developer.chrome.com/docs/webstore/i18n/#choosing-locales-to-support):<br>
 You have to add two language files, one .md and one .json in the folders linked above.
 
 to understand the structure:
