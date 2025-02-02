@@ -7,7 +7,7 @@ Here is the pricing of IMDB, it is a minimum of 150$ plus api usage costs.
 
 Here you can see the TMDB usage statistics:
 
-![image](https://github.com/user-attachments/assets/3b78ab3e-260a-4154-be35-dd3a7b5bbcba)
+![image](https://github.com/user-attachments/assets/daf0dd28-ee41-4b21-8d5c-67ee1ab662d2)
 
 
 ## Information
