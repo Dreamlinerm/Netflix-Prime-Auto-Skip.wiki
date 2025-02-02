@@ -2,6 +2,7 @@
 
 IMDB is only free for 1000 requests per day, while TMDB is completely free. 
 Here is the pricing of IMDB, it is a minimum of 150$ plus api usage costs. 
+
 ![image](https://github.com/user-attachments/assets/9c157c7b-53d6-4840-80da-de9059306a1f)
 
 Here you can see the TMDB usage statistics:
