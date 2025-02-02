@@ -1,0 +1,24 @@
+## Why TMDB, not IMDB?
+
+IMDB is only free for 1000 requests per day, while TMDB is completely free. 
+Here is the pricing of IMDB, it is a minimum of 150$ plus api usage costs. 
+![image](https://github.com/user-attachments/assets/779e730c-0c26-48a4-a550-ab0119889939)
+
+Here you can see the TMDB usage statistics:
+![image](https://github.com/user-attachments/assets/3b78ab3e-260a-4154-be35-dd3a7b5bbcba)
+
+
+## Information
+
+Click on Rating to go to the TMDB page of the movie.
+
+The ratings are gathered from the TMDB API. Ratings are refreshed every month.
+If there is no score they are refreshed once per day. If the movie is newer than 50 days and has less than 100 votes it will get refreshed every 3 days.
+
+| Rating | Explanation |
+| --- | --- |
+| ? | Title not found |
+| <img src="docs/Logos/greyBox.svg" height="20px"> | ? or less than 30 votes |
+| <img src="docs/Logos/redBox.svg" height="20px"> | <= 5.5 stars|
+| <img src="docs/Logos/yellowBox.svg" height="20px"> | <= 7 stars|
+| <img src="docs/Logos/greenBox.svg" height="20px"> | >7 stars|
