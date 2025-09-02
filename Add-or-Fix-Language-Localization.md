@@ -17,7 +17,7 @@ You have to add two language files, one .md and one .json in the folders linked 
 - [x] [French (fr)](https://github.com/Dreamlinerm/Netflix-Prime-Auto-Skip/blob/main/src/locales/fr.json) 🌐
 - [x] [Spanish (es)](https://github.com/Dreamlinerm/Netflix-Prime-Auto-Skip/blob/main/src/locales/es.json) 🌐
 - [x] [Portuguese (pt)](https://github.com/Dreamlinerm/Netflix-Prime-Auto-Skip/blob/main/src/locales/pt.json) 🌐
-- [x] [Italian (it)](https://github.com/Dreamlinerm/Netflix-Prime-Auto-Skip/blob/main/src/locales/it.json) 🌐
+- [x] [Italian (it)](https://github.com/Dreamlinerm/Netflix-Prime-Auto-Skip/blob/main/src/locales/it.json) 🌐 @zeriyu
 - [x] [Portuguese Brazil(pt_BR)](https://github.com/Dreamlinerm/Netflix-Prime-Auto-Skip/blob/main/src/locales/pt_BR.json) @andercard0
 - [x] [Japanese (ja)](https://github.com/Dreamlinerm/Netflix-Prime-Auto-Skip/blob/main/src/locales/ja.json) 🌐
 - [x] [Polish (pl)](https://github.com/Dreamlinerm/Netflix-Prime-Auto-Skip/blob/main/src/locales/pl.json) 🌐
